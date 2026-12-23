@@ -1,0 +1,8 @@
+{
+  "name": "faisal-codes-ai-whatsapp-payment-reminder-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp payment reminder bot for shops — polite escalating invoice reminders, PAID/SNOOZE/STOP replies. Zero-dependency Node.js.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "demo": "node demo.js", "test": "node --test" },
+  "license": "MIT"
+}
